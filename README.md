@@ -12,6 +12,11 @@ I explore the intersection of logic, imagination and creation.
 - Data, algorithms and analytical reasoning
 - Literature, philosophy and digital art
 
+## Selected technical work
+
+- [OlaMart](https://github.com/mhaephor/olamart) — a Node.js, Express and MongoDB e-commerce framework; portfolio review underway.
+- [Open-source archive refactor](https://github.com/Syknapse/Contribute-To-This-Project/pull/2691) — contributed a merged HTML-to-JSON archiving upgrade to an established community project.
+
 ## Philosophy
 
 To understand what can be understood.
